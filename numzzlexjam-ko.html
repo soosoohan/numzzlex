@@ -530,14 +530,14 @@ margin-top: 30px;
 <body>
     <div class="blackboard">
         <div id="startScreen">
-    <button class="back-button"  onclick="location.href='index.html'">
+  <div class="toolbar"> 
+   <button class="back-button"  onclick="location.href='index.html'">
    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
     <path d="M19 12H5M5 12L12 19M5 12L12 5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
   </svg>
  </button>
-    <h1 class="chalk-text main-title">넘즐X 잼</h1>
-        <br><br><br>
-        <div class="game-menu">
+    <h1>넘즐X 잼</h1>
+  </div><div class="game-menu">
             <div class="target-input-container">
                 <label id="target-label">🎯 도전할 모드를 선택하세요</label>
             </div>
@@ -558,9 +558,16 @@ margin-top: 30px;
 
     <!-- 게임 화면 -->
     <div id="gameScreen" class="hidden">
-        <div class="game-container">
-            <div class="game-header">
+    <div class="toolbar"> 
+<button class="back-button"  onclick="backToStart()" class="main-game-button">
+   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M19 12H5M5 12L12 19M5 12L12 5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+ </button>    
                 <h1>넘즐X 잼</h1>
+</div>
+    <div class="game-container">
+            <div class="game-header">
       <p>🎯 모드: <span id="modeDisplay" class="font-bold"></span></p>
             </div>
 
