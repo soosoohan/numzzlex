@@ -257,19 +257,37 @@ body {
 
 .score-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
-    gap: 15px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
     margin-bottom: 20px;
-    font-size: 1.1rem;
 }
 
 .score-card {
+    box-sizing: border-box;
+    min-width: 0;
     text-align: center;
-    padding: 15px;
+    padding: 12px 6px;
     background: rgba(255,255,255,0.9);
     border-radius: 10px;
     box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-    font-size: clamp(1.1rem, 3.3vw, 1.3rem);
+    overflow: hidden;
+}
+
+.score-card h3 {
+    margin: 0 0 6px;
+    font-size: clamp(0.8rem, 3.2vw, 1.1rem);
+    white-space: nowrap;
+    text-align: center;
+}
+
+.score-card p {
+    margin: 0;
+    font-size: clamp(1rem, 4vw, 1.5rem);
+    font-weight: bold;
+}
+
+.score-card.round {
+    border: 6px solid #FFD700;
 }
 
 .score-card.player {
@@ -573,7 +591,7 @@ margin-top: 30px;
             </div>
 
             <div class="score-grid">
-                <div class="score-card">
+           <div class="score-card round">
                     <h3>라운드</h3>
                     <p id="roundDisplay"></p>
                 </div>
