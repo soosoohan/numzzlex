@@ -514,28 +514,10 @@ margin-top: 30px;
     .bottom-buttons .main-game-button {
         flex: 1;
     }
-
 .score-grid {
-    display: flex;
-    justify-content: space-between;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
     gap: 5px;
-    flex-wrap: nowrap;
 }
-
-.score-card {
-    flex: 1;
-    max-width: 100px;
-    text-align: center;
-    background: rgba(255,255,255,0.9);
-    border-radius: 10px;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-}
-.score-card.player {
-    border: 6px solid #87CEEB;
-}
-
-.score-card.computer {
-    border: 6px solid #FFB6C1;
 }
 @media (max-width: 480px) {  
 .toolbar h1 {
@@ -622,10 +604,10 @@ margin-top: 30px;
 
                 <div id="playerActionButtons" class="action-buttons">
                     <button onclick="submitExpression()" class="main-game-button">
-                        ✅ 제출
+                        제출
                     </button>
                     <button onclick="resetExpression()" class="main-game-button">
-                        🔄 초기화 
+                        초기화 
                     </button>
                    </div>
             <div id="nextRoundArea" class="hidden next-round-section">
